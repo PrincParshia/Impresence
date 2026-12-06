@@ -1,0 +1,21 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "princ.impresence.client.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "client": [
+        "MinecraftMixin",
+        "multiplayer.ClientLevelMixin",
+        "renderer.block.BlockModelLighterMixin",
+        "renderer.block.ModelBlockRendererMixin",
+        "renderer.entity.LivingEntityRendererInvoker",
+        "renderer.extract.LevelExtractorMixin",
+        "world.level.block.SnowLayerBlockMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+    }
+}
